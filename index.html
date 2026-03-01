@@ -15,21 +15,27 @@
 </head>
 <body>
   <main>
-    <picture>
-      <source srcset="./images/image-product-desktop.jpg" media="(min-width: 1024px)">
-      <source srcset="./images/image-product-mobile.jpg" media="(min-width: 375px)">
-      <img src="images/image-product-mobile.jpg" alt="Image Product">
-    </picture>
-    <h5>Perfume</h5>
+    <section class="image-section">
+      <picture>
+        <source srcset="./images/image-product-desktop.jpg" media="(min-width: 1024px)">
+        <source srcset="./images/image-product-mobile.jpg" media="(min-width: 375px)">
+        <img src="images/image-product-mobile.jpg" alt="Image Product">
+      </picture>
+    </section>
+    
+    <section class="text-section">
+      <h5>Perfume</h5>
 
-    <h1>Gabrielle Essence Eau De Parfum</h1>
+      <h1 id="product-name">Gabrielle Essence Eau De Parfum</h1>
 
-    <p>A floral, solar and voluptuous interpretation composed by Olivier Polge, 
-    Perfumer-Creator for the House of CHANEL.</p>
+      <p>A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+      Perfumer-Creator for the House of CHANEL.</p>
 
-    <h1 id="price">$149.99</h1><sup>$169.99</sup>
+      <span><h1 id="price">$149.99</h1><sup>$169.99</sup></span>
 
-    <button><i class="fa-solid fa-cart-shopping"></i>Add to Cart</button>
+      <button><i class="fa-solid fa-cart-shopping"></i>Add to Cart</button>
+    </section>
+    
   </main>
   
   <footer>
